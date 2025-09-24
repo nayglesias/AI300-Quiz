@@ -1,0 +1,302 @@
+﻿Therapy Module,Generic Name,Brand Name (Proprietary),Pharmacologic Class,Pharmacy Year,Semester
+Cardiology (544),Sacubitril/ Valsartan,Entresto,Angiotensin II Receptor Blocker (ARB)/ Neprilysin Inhibitor,P1,Fall
+Cardiology (544),Ranolazine,Ranexa,Antianginal Agent,P1,Fall
+Cardiology (544),Nitroglycerin,Nitro-Stat,"Antianginal Agent, Vasodilator",P1,Fall
+Cardiology (544),Isosorbide mononitrate,Imdur,"Antianginal Agent, Vasodilator",P1,Fall
+Cardiology (544),Digoxin,"Digitek, Lanoxin","Antiarrhythmic Agent, Cardiac Glycoside",P1,Fall
+Cardiology (544),Amiodarone,"Nexterone, Pacerone","Antiarrhythmic Agent, Class III",P1,Fall
+Cardiology (544),Dabigatran,Pradaxa,"Anticoagulant, Direct Thrombin Inhibitor; Direct Oral Anticoagulant (DOAC)",P1,Fall
+Cardiology (544),Apixaban,Eliquis,"Anticoagulant, Factor Xa Inhibitor; Direct Oral Anticoagulant (DOAC)",P1,Fall
+Cardiology (544),Rivaroxaban,Xarelto,"Anticoagulant, Factor Xa Inhibitor; Direct Oral Anticoagulant (DOAC)",P1,Fall
+Cardiology (544),Enoxaparin,Lovenox,"Anticoagulant, Low Molecular Weight Heparin (LMWH)",P1,Fall
+Cardiology (544),Warfarin,Coumadin,"Anticoagulant, Vitamin K Antagonist",P1,Fall
+Cardiology (544),Doxazosin,"Cardura, Cardura XL","Antihypertensive, Alpha 1 Blocker",P1,Fall
+Cardiology (544),Terazosin,Hytrin,"Antihypertensive, Alpha 1 Blocker",P1,Fall
+Cardiology (544),Clonidine,Catapres,"Antihypertensive, Alpha 2-Adrenergic Agonist",P1,Fall
+Cardiology (544),Irbesartan,Avapro,"Antihypertensive, Angiotensin II Receptor Blocker (ARB)",P1,Fall
+Cardiology (544),Valsartan,Diovan,"Antihypertensive, Angiotensin II Receptor Blocker (ARB)",P1,Fall
+Cardiology (544),Losartan,Cozaar,"Antihypertensive, Angiotensin II Receptor Blocker (ARB)",P1,Fall
+Cardiology (544),Benazepril,Lotensin,"Antihypertensive, Angiotensin-Converting Enzyme (ACE) Inhibitor",P1,Fall
+Cardiology (544),Enalapril,Vasotec,"Antihypertensive, Angiotensin-Converting Enzyme (ACE) Inhibitor",P1,Fall
+Cardiology (544),Fosinopril,Monopril,"Antihypertensive, Angiotensin-Converting Enzyme (ACE) Inhibitor",P1,Fall
+Cardiology (544),Lisinopril,"Prinivil, Zestril","Antihypertensive, Angiotensin-Converting Enzyme (ACE) Inhibitor",P1,Fall
+Cardiology (544),Labetalol,Trandate,"Antihypertensive, Beta-Blocker with Alpha-Blocking Activity",P1,Fall
+Cardiology (544),Carvedilol,Coreg (CR),"Antihypertensive, Beta-Blocker with Alpha-Blocking Activity",P1,Fall
+Cardiology (544),Atenolol,Tenormin,"Antihypertensive, Beta-Blocker, Beta-1 Selective",P1,Fall
+Cardiology (544),Bisoprolol,Zebeta,"Antihypertensive, Beta-Blocker, Beta-1 Selective",P1,Fall
+Cardiology (544),Metoprolol succinate,Toprol XL,"Antihypertensive, Beta-Blocker, Beta-1 Selective",P1,Fall
+Cardiology (544),Metoprolol tartrate,Lopressor,"Antihypertensive, Beta-Blocker, Beta-1 Selective",P1,Fall
+Cardiology (544),Nebivolol,Bystolic,"Antihypertensive, Beta-Blocker, Beta-1 Selective",P1,Fall
+Cardiology (544),Propranolol,Inderal LA (Inderal XL),"Antihypertensive, Beta-Blocker, Beta-1 Selective",P1,Fall
+Cardiology (544),Furosemide,Lasix,"Antihypertensive, Loop Diuretic",P1,Fall
+Cardiology (544),Torsemide,Demadex,"Antihypertensive, Loop Diuretic",P1,Fall
+Cardiology (544),Triamterene/ Hydrochlorothiazide,"Dyazide, Maxzide","Antihypertensive, Potassium Sparing/ Thiazide Diuretic",P1,Fall
+Cardiology (544),Eplerenone,Inspra,"Antihypertensive, Potassium Sparing Diuretic; Aldosterone Receptor Antagonist",P1,Fall
+Cardiology (544),Spironolactone,Aldactone,"Antihypertensive, Potassium Sparing Diuretic; Aldosterone Receptor Antagonist",P1,Fall
+Cardiology (544),Chlorthalidone,Hygroton,"Antihypertensive, Thiazide Diuretic",P1,Fall
+Cardiology (544),Hydrochlorothiazide,Microzide,"Antihypertensive, Thiazide Diuretic",P1,Fall
+Cardiology (544),Hydralazine,"Generic Only, Hydralazine","Antihypertensive, Vasodilator",P1,Fall
+Cardiology (544),Colesevelam,Welchol,"Antilipemic Agent, Bile Acid Sequestrant",P1,Fall
+Cardiology (544),Ezetimibe,Zetia,"Antilipemic Agent, Cholesterol absorption inhibitor",P1,Fall
+Cardiology (544),Fenofibrate,"TriCor, Trilipix","Antilipemic Agent, Fibric Acid",P1,Fall
+Cardiology (544),Atorvastatin,Lipitor,"Antilipemic Agent, HMG-CoA Reductase Inhibitor",P1,Fall
+Cardiology (544),Lovastatin,Mevacor,"Antilipemic Agent, HMG-CoA Reductase Inhibitor",P1,Fall
+Cardiology (544),Pravastatin,Pravachol,"Antilipemic Agent, HMG-CoA Reductase Inhibitor",P1,Fall
+Cardiology (544),Rosuvastatin,Crestor,"Antilipemic Agent, HMG-CoA Reductase Inhibitor",P1,Fall
+Cardiology (544),Simvastatin,Zocor,"Antilipemic Agent, HMG-CoA Reductase Inhibitor",P1,Fall
+Cardiology (544),Omega-3-Ethyl Esters,Lovaza,"Antilipemic Agent, Omega-3 Fatty Acids",P1,Fall
+Cardiology (544),Dipyridamole/ Aspirin,Aggrenox,Antiplatelet Agent,P1,Fall
+Cardiology (544),Prasugrel,Effient,"Antiplatelet Agent, P2Y12 Receptor Inhibitor",P1,Fall
+Cardiology (544),Clopidogrel,Plavix,"Antiplatelet Agent, P2Y12 Receptor Inhibitor",P1,Fall
+Cardiology (544),Ticagrelor,Brilinta,"Antiplatelet Agent, P2Y12 Receptor Inhibitor",P1,Fall
+Cardiology (544),Amlodipine,Norvasc,"Antihypertensive, Dihydropyridine Calcium Channel Blocker",P1,Fall
+Cardiology (544),Felodipine,Plendil,"Antihypertensive, Dihydropyridine Calcium Channel Blocker",P1,Fall
+Cardiology (544),Nifedipine (XL),Procardia (XL),"Antihypertensive, Dihydropyridine Calcium Channel Blocker",P1,Fall
+Cardiology (544),Diltiazem,"Cardizem, Cartia, Taztia XT","Antihypertensive, Nondihydropyridine Calcium Channel Blocker",P1,Fall
+Cardiology (544),Verapamil,"Calan, Isoptin, Verelan","Antihypertensive, Nondihydropyridine Calcium Channel Blocker",P1,Fall
+NonRx/SelfCare (506),Pseudoephedrine,Sudafed,Decongestant (Alpha agonist),P1,Fall
+NonRx/SelfCare (506),Cetirizine,Zyrtec,Histamine H1 Antagonist,P1,Fall
+NonRx/SelfCare (506),Fexofenadine,Allegra,Histamine H1 Antagonist,P1,Fall
+NonRx/SelfCare (506),Levocetirizine,Xyzal,Histamine H1 Antagonist,P1,Fall
+NonRx/SelfCare (506),Diphenhydramine,Benadryl,Histamine H1 Antagonist,P1,Fall
+Endocrine (555),Phentermine,Adipex-P,Anorexiant; Central Nervous System Stimulant; Sympathomimetic,P1,Spring
+Endocrine (555),Metformin,"Glucophage, Glumetza","Antidiabetic Agent, Biguanide",P1,Spring
+Endocrine (555),Linagliptin,Tradjenta,"Antidiabetic Agent, Dipeptidyl Peptidase IV (DPP-IV) Inhibitor",P1,Spring
+Endocrine (555),Sitagliptin,Januvia,"Antidiabetic Agent, Dipeptidyl Peptidase IV (DPP-IV) Inhibitor",P1,Spring
+Endocrine (555),Dulaglutide,Trulicity,"Antidiabetic Agent, Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist",P1,Spring
+Endocrine (555),Exenatide,"Byetta, Bydureon (ER)","Antidiabetic Agent, Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist",P1,Spring
+Endocrine (555),Liraglutide,"Victoza, Saxenda","Antidiabetic Agent, Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist",P1,Spring
+Endocrine (555),Semaglutide,"Ozempic (Injectable), Rybelsus (Oral), Wegovy (Injectable)","Antidiabetic Agent, Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist",P1,Spring
+Endocrine (555),Tirzepatide,Mounjaro,"Antidiabetic Agent, Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist/ Gastric inhibitory polypeptide (GIP) Receptor Agonist",P1,Spring
+Endocrine (555),Canagliflozin,Invokana,"Antidiabetic Agent, Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor",P1,Spring
+Endocrine (555),Empagliflozin,Jardiance,"Antidiabetic Agent, Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor",P1,Spring
+Endocrine (555),Dapagliflozin,Farxiga,"Antidiabetic Agent, Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor",P1,Spring
+Endocrine (555),Glimepiride,Amaryl,"Antidiabetic Agent, Sulfonylurea",P1,Spring
+Endocrine (555),Glyburide,"Diabeta, Glynase","Antidiabetic Agent, Sulfonylurea",P1,Spring
+Endocrine (555),Glipizide,Glucotrol,"Antidiabetic Agent, Sulfonylurea",P1,Spring
+Endocrine (555),Pioglitazone,Actos,"Antidiabetic Agent, Thiazolidinedione",P1,Spring
+Endocrine (555),Methimazole,Tapazole,Antithyroid Agent,P1,Spring
+Endocrine (555),Insulin NPH,"Humulin N, Novolin N","Insulin, Intermediate-Acting",P1,Spring
+Endocrine (555),Insulin Glargine,"Lantus, Basaglar, Toujeo (300 units/mL)","Insulin, Long-Acting",P1,Spring
+Endocrine (555),Insulin Degludec,Tresiba,"Insulin, Long-Acting",P1,Spring
+Endocrine (555),Insulin Aspart,NovoLog,"Insulin, Rapid-Acting",P1,Spring
+Endocrine (555),Insulin Lispro,Humalog,"Insulin, Rapid-Acting",P1,Spring
+Endocrine (555),Insulin Regular,"Humulin R, Novolin R","Insulin, Short-Acting",P1,Spring
+Endocrine (555),Levothyroxine,"Synthroid, Levoxyl",Thyroid Product,P1,Spring
+Endocrine (555),Thyroid extract,Armour Thyroid,Thyroid Product,P1,Spring
+GI/Nutrition (618),Mesalamine,"Apriso, Lialda, Pentasa",Aminosalicylate,P1,Spring
+GI/Nutrition (618),Sulfasalazine,"Azulfidine, Sulfazine",Aminosalicylate,P1,Spring
+GI/Nutrition (618),Dicyclomine,Bentyl,Anticholinergic Agent,P1,Spring
+GI/Nutrition (618),Hyoscyamine,"Levbid, Levsin",Anticholinergic Agent,P1,Spring
+GI/Nutrition (618),Diphenoxylate/ Atropine,Lomotil,Antidiarrheal,P1,Spring
+GI/Nutrition (618),Metoclopramide,Reglan,"Antiemetic, Dopamine Antagonist; Gastrointestinal Agent, Prokinetic",P1,Spring
+GI/Nutrition (618),Promethazine,Phenergan,"Antiemetic, Histamine H1 Antagonist",P1,Spring
+GI/Nutrition (618),Ondansetron,Zofran,"Antiemetic, Selective 5HT3 Receptor Antagonist",P1,Spring
+GI/Nutrition (618),Prochlorperazine,Compazine,"Antiemetic; Antipsychotic, Typical",P1,Spring
+GI/Nutrition (618),Lubiprostone,Amitiza,"Gastrointestinal Agent, Chloride Channel Activator",P1,Spring
+GI/Nutrition (618),Linaclotide,Linzess,"Gastrointestinal Agent, Miscellaneous; Guanylate Cyclase-C (GC-C) Agonist",P1,Spring
+GI/Nutrition (618),Pantoprazole,Protonix,Proton Pump Inhibitor (PPI),P1,Spring
+GI/Nutrition (618),Dexlansoprazole,Dexilant,Proton Pump Inhibitor (PPI),P1,Spring
+NonRx/SelfCare (506),Acetaminophen,Tylenol,"Analgesic, Nonopioid",P1,Spring
+NonRx/SelfCare (506),Loperamide,Imodium,Antidiarrheal,P1,Spring
+NonRx/SelfCare (506),Meclizine,"Dramamine, Antivert","Antiemetic, Histamine H1 Antagonist",P1,Spring
+NonRx/SelfCare (506),Dextromethorphan,Delsym,"Antitussive, N-Methyl-D-Aspartate (NMDA) Receptor Antagonist",P1,Spring
+NonRx/SelfCare (506),Fluticasone (Nasal),Flonase,"Corticosteroid, Nasal",P1,Spring
+NonRx/SelfCare (506),Mometasone (Nasal),Nasonex,"Corticosteroid, Nasal",P1,Spring
+NonRx/SelfCare (506),Famotidine,Pepcid,Histamine H2 Antagonist,P1,Spring
+NonRx/SelfCare (506),Polyethylene glycol,Miralax,"Laxative, Osmotic",P1,Spring
+NonRx/SelfCare (506),Ibuprofen,"Motrin, Advil",Nonsteroidal Anti-inflammatory Drug (NSAID),P1,Spring
+NonRx/SelfCare (506),Naproxen,"Naprosyn, Aleve",Nonsteroidal Anti-inflammatory Drug (NSAID),P1,Spring
+NonRx/SelfCare (506),Esomeprazole,Nexium,Proton Pump Inhibitor (PPI),P1,Spring
+NonRx/SelfCare (506),Lansoprazole,Prevacid,Proton Pump Inhibitor (PPI),P1,Spring
+NonRx/SelfCare (506),Omeprazole,Prilosec,Proton Pump Inhibitor (PPI),P1,Spring
+Respir/Immunol (603),Epinephrine,"Epipen, Auvi-Q",Alpha/Beta Agonist,P1,Spring
+Respir/Immunol (603),Tiotropium,Spiriva,"Anticholinergic Agent, Long-Acting",P1,Spring
+Respir/Immunol (603),Ipratropium/ Albuterol,Combivent,"Anticholinergic Agent/ Beta 2 Agonist, Short-Acting",P1,Spring
+Respir/Immunol (603),Benzonatate,Tessalon Perles,Antitussive,P1,Spring
+Respir/Immunol (603),Albuterol,"ProAir HFA, Ventolin HFA","Beta 2 Agonist, Short-Acting",P1,Spring
+Respir/Immunol (603),Levalbuterol,Xopenex HFA,"Beta 2 Agonist, Short-Acting",P1,Spring
+Respir/Immunol (603),Fluticasone (Oral Inhalation),Flovent HFA,"Corticosteroid, Inhalant",P1,Spring
+Respir/Immunol (603),Beclomethasone (Oral Inhalation),QVAR Redihaler,"Corticosteroid, Inhalant",P1,Spring
+Respir/Immunol (603),Budesonide/ Formoterol,Symbicort,"Corticosteroid, Inhalant/ Beta 2 Agonist, Long Acting",P1,Spring
+Respir/Immunol (603),Fluticasone/ Salmeterol,Advair Diskus,"Corticosteroid, Inhalant/ Beta 2 Agonist, Long Acting",P1,Spring
+Respir/Immunol (603),Methylprednisolone (Oral),Medrol,"Corticosteroid, Systemic",P1,Spring
+Respir/Immunol (603),Prednisone,Deltasone,"Corticosteroid, Systemic",P1,Spring
+Respir/Immunol (603),Azelastine (Nasal),Astepro,Histamine H1 Antagonist,P1,Spring
+Respir/Immunol (603),Montelukast,Singulair,Leukotriene Receptor Antagonist,P1,Spring
+ID (604),Hydroxychloroquine,Plaquenil,Aminoquinoline (Antimalarial),P2,Fall
+ID (604),Albendazole,Albenza,Anthelmintic,P2,Fall
+ID (604),Meropenem,Merrem,"Antibiotic, Carbapenem",P2,Fall
+ID (604),Cefazolin,Ancef,"Antibiotic, Cephalosporin (1st Generation)",P2,Fall
+ID (604),Cephalexin,Keflex,"Antibiotic, Cephalosporin (1st Generation)",P2,Fall
+ID (604),Cefuroxime,Ceftin,"Antibiotic, Cephalosporin (2nd Generation)",P2,Fall
+ID (604),Cefdinir,Omnicef,"Antibiotic, Cephalosporin (3rd Generation)",P2,Fall
+ID (604),Cefepime,Maxipime,"Antibiotic, Cephalosporin (4th Generation)",P2,Fall
+ID (604),Ciprofloxacin (Oral),Cipro,"Antibiotic, Fluoroquinolone",P2,Fall
+ID (604),Levofloxacin,Levaquin,"Antibiotic, Fluoroquinolone",P2,Fall
+ID (604),Moxifloxacin,Avelox,"Antibiotic, Fluoroquinolone",P2,Fall
+ID (604),Vancomycin,Vancocin,"Antibiotic, Glycopeptide",P2,Fall
+ID (604),Clindamycin (Systemic),Cleocin,"Antibiotic, Lincosamide",P2,Fall
+ID (604),Azithromycin,Zithromax,"Antibiotic, Macrolide",P2,Fall
+ID (604),Clarithromycin,Biaxin,"Antibiotic, Macrolide",P2,Fall
+ID (604),Fidaxomicin,Dificid,"Antibiotic, Macrolide",P2,Fall
+ID (604),Nitrofurantoin,Macrobid,"Antibiotic, Miscellaneous",P2,Fall
+ID (604),Trimethoprim/ Sulfamethoxazole,Bactrim,"Antibiotic, Miscellaneous/ Antibiotic, Sulfonamide",P2,Fall
+ID (604),Chlorhexidine,Peridex,"Antibiotic, Oral Rinse",P2,Fall
+ID (604),Linezolid,Zyvox,"Antibiotic, Oxazolidinone",P2,Fall
+ID (604),Amoxicillin,Amoxil,"Antibiotic, Penicillin",P2,Fall
+ID (604),Amoxicillin/ Clavulanate,Augmentin,"Antibiotic, Penicillin",P2,Fall
+ID (604),Penicillin,Pen VK,"Antibiotic, Penicillin",P2,Fall
+ID (604),Piperacillin/ Tazobactam,Zosyn,"Antibiotic, Penicillin",P2,Fall
+ID (604),Rifaximin,Xifaxan,"Antibiotic, Rifamycin",P2,Fall
+ID (604),Doxycycline,Doryx,"Antibiotic, Tetracycline",P2,Fall
+ID (604),Minocycline,"Minocin, Solodyn","Antibiotic, Tetracycline",P2,Fall
+ID (604),Amphotericin B,Fungizone,Antifungal Agent,P2,Fall
+ID (604),Nystatin (Systemic),Bio-Statin,Antifungal Agent,P2,Fall
+ID (604),Fluconazole,Diflucan,"Antifungal Agent, Azole Derivative",P2,Fall
+ID (604),Micafungin,Mycamine,"Antifungal Agent, Echinocandin",P2,Fall
+ID (604),Ketoconazole (Topical),Nizoral,"Antifungal Agent, Imidazole Derivative",P2,Fall
+ID (604),Glecaprevir/ Pibrentasvir,Mavyret,"Antihepaciviral, NS3/4A Protease Inhibitor (Anti-HCV); NS5A Inhibitor",P2,Fall
+ID (604),Entecavir,Baraclude,"Antihepadnaviral, Reverse Transcriptase Inhibitor, Nucleoside (Anti-HBV)",P2,Fall
+ID (604),Nitazoxanide,Alinia,Antiprotozoal,P2,Fall
+ID (604),Metronidazole,Flagyl,"Antiprotozoal, Nitroimidazole",P2,Fall
+ID (604),Dolutegravir,Tivicay,"Antiretroviral, Integrase Inhibitor",P2,Fall
+ID (604),Bictegravir/ Emtricitabine/ Tenofovir,Biktarvy,"Antiretroviral, Integrase Inhibitor / Antiretroviral, Reverse Transcriptase Inhibitor, Nucleoside/Nucleotide (NRTI)",P2,Fall
+ID (604),Atazanavir,Reyataz,"Antiretroviral, Protease Inhibitor",P2,Fall
+ID (604),Emtricitabine/ Tenofovir,Truvada,"Antiretroviral, Reverse Transcriptase Inhibitor, Nucleoside/Nucleotide (NRTI)",P2,Fall
+ID (604),Acyclovir,Zovirax,Antiviral Agent,P2,Fall
+ID (604),Valacyclovir,Valtrex,Antiviral Agent,P2,Fall
+ID (604),Oseltamivir,Tamiflu,"Antiviral Agent, Neuraminidase Inhibitor",P2,Fall
+Immunization (546),Influenza Vaccine (Inactivated),"Fluzone, Fluvirin","Vaccine, Inactivated",P2,Fall
+Immunization (546),Pneumococcal Vaccine (Conjugate and Polysaccharide),"Prevnar 13, Prevnar 20, Pneumovax 23","Vaccine, Inactivated",P2,Fall
+Immunization (546),"Tetanus, Diphtheria and Pertussis Vaccine","Adacel, Boostrix","Vaccine, Inactivated",P2,Fall
+Immunization (546),Zoster Vaccine (Recombinant),Shingrix,"Vaccine, Inactivated",P2,Fall
+Immunization (546),Meningococcal Vaccine,"Menquadfi, Menveo Trumenba, Bexsero","Vaccine, Inactivated (Bacterial)",P2,Fall
+Immunization (546),Human Papillomavirus Vaccine,Gardasil 9,"Vaccine, Inactivated (Viral)",P2,Fall
+Immunization (546),Hepatitis B Vaccine,"Engerix-B, Recombivax Hb, Heplisav, Prehebrio","Vaccine, Inactivated (Viral), Recombinant",P2,Fall
+Immunization (546),Varicella Vaccine,Varivax,"Vaccine, Live (Viral)",P2,Fall
+Immunization (546),COVID-19 Vaccine (mRNA),"Comirnaty, Spikevax","Vaccine, mRNA",P2,Fall
+Nephro/Urol (606),Finasteride,"Propecia, Proscar",5 Alpha-Reductase Inhibitor,P2,Fall
+Nephro/Urol (606),Donepezil,Aricept,Acetylcholinesterase Inhibitor (Central),P2,Fall
+Nephro/Urol (606),Tamsulosin,Flomax,Alpha 1 Blocker,P2,Fall
+Nephro/Urol (606),Tizanidine,Zanaflex,Alpha 2-Adrenergic Agonist,P2,Fall
+Nephro/Urol (606),Lidocaine,Lidoderm,"Analgesic, Topical; Local Anesthetic",P2,Fall
+Nephro/Urol (606),Oxybutynin,Oxytrol,"Antispasmodic Agent, Urinary",P2,Fall
+Nephro/Urol (606),Mirabegron,Myrbetriq,Beta-3 Agonist,P2,Fall
+Nephro/Urol (606),Potassium chloride,Klor-Con,Electrolyte Supplement (Oral),P2,Fall
+Nephro/Urol (606),Finerenone,Kerendia,Nonsteroidal Mineralocorticoid (Aldosterone) Receptor Antagonist,P2,Fall
+Nephro/Urol (606),Sildenafil,"Viagra, Revatio",Phosphodiesterase-5 enzyme inhibitor,P2,Fall
+Nephro/Urol (606),Tadalafil,"Cialis, Adcirca",Phosphodiesterase-5 enzyme inhibitor,P2,Fall
+Nephro/Urol (606),Cholecalciferol,Delta D3,Vitamin D analog,P2,Fall
+Neurology (556),Benztropine,Cogentin,"Anti-Parkinson's Agent, Anticholinergic",P2,Spring
+Neurology (556),Carbidopa/ Levodopa,Sinemet,"Anti-Parkinson's Agent, Decarboxylase Inhibitor/ Dopamine Precursor",P2,Spring
+Neurology (556),Ropinirole,Requip,"Anti-Parkinson's Agent, Dopamine Agonist",P2,Spring
+Neurology (556),Sumatriptan,Imitrex,"Antimigraine Agent, Serotonin 5-HT Receptor Agonist",P2,Spring
+Neurology (556),Carbamazepine,Tegretol,Antiseizure Agent,P2,Spring
+Neurology (556),Divalproex,Depakote,Antiseizure Agent,P2,Spring
+Neurology (556),Lamotrigine,Lamictal,Antiseizure Agent,P2,Spring
+Neurology (556),Levetiracetam,Keppra,Antiseizure Agent,P2,Spring
+Neurology (556),Oxcarbazepine,Trileptal,Antiseizure Agent,P2,Spring
+Neurology (556),Topiramate,Topamax,Antiseizure Agent,P2,Spring
+Neurology (556),Clobazam,"Onfi, Sympazan","Antiseizure Agent, Benzodiazepine",P2,Spring
+Neurology (556),Gabapentin,Neurontin,"Antiseizure Agent, GABA analog",P2,Spring
+Neurology (556),Pregabalin,Lyrica,"Antiseizure Agent, GABA analog",P2,Spring
+Neurology (556),Phenytoin,Dilantin,"Antiseizure Agent, Hydantoin",P2,Spring
+Neurology (556),Lacosamide,Vimpat,"Antiseizure Agent, Miscellaneous",P2,Spring
+Neurology (556),Propofol,Diprivan,General Anesthetic,P2,Spring
+Neurology (556),Memantine,Namenda,N-Methyl-D-Aspartate (NMDA) Receptor Antagonist,P2,Spring
+Neurology (556),Diclofenac,Voltaren,Nonsteroidal Anti-inflammatory Drug (NSAID),P2,Spring
+Neurology (556),Meloxicam,Mobic,Nonsteroidal Anti-inflammatory Drug (NSAID),P2,Spring
+Neurology (556),Celecoxib,Celebrex,"Nonsteroidal Anti-Inflammatory Drug (NSAID), COX-2 Selective",P2,Spring
+Neurology (556),Ketorolac,Toradol,"Nonsteroidal Anti-inflammatory Drug (NSAID), Parenteral",P2,Spring
+Neurology (556),Fentanyl (Transdermal),Duragesic,Opioid Analgesic,P2,Spring
+Neurology (556),Methadone,Methadose,Opioid Analgesic,P2,Spring
+Neurology (556),Oxycodone,OxyContin (ER) Roxicodone (IR),Opioid Analgesic,P2,Spring
+Neurology (556),Tramadol,Ultram,Opioid Analgesic,P2,Spring
+Neurology (556),Hydrocodone/ Acetaminophen,"Lortab, Vicodin",Opioid Analgesic Combination Product,P2,Spring
+Neurology (556),Buprenorphine,Subutex,"Opioid Analgesic, Opioid Partial Agonist",P2,Spring
+Neurology (556),Buprenorphine/ Naloxone,Suboxone,"Opioid Analgesic, Opioid Partial Agonist/ Opioid Antagonist",P2,Spring
+Neurology (556),Baclofen,Lioresal,Skeletal Muscle Relaxant,P2,Spring
+Neurology (556),Cyclobenzaprine,Flexeril,Skeletal Muscle Relaxant,P2,Spring
+Neurology (556),Methocarbamol,Robaxin,Skeletal Muscle Relaxant,P2,Spring
+Psychiatry (602),Hydroxychloroquine,Intuniv,Alpha 2-Adrenergic Agonist,P2,Spring
+Psychiatry (602),Buspirone,Buspar,Antianxiety Agent,P2,Spring
+Psychiatry (602),Citalopram,Celexa,"Antidepressant, Selective Serotonin Reuptake Inhibitor (SSRI)",P2,Spring
+Psychiatry (602),Escitalopram,Lexapro,"Antidepressant, Selective Serotonin Reuptake Inhibitor (SSRI)",P2,Spring
+Psychiatry (602),Fluoxetine,Prozac,"Antidepressant, Selective Serotonin Reuptake Inhibitor (SSRI)",P2,Spring
+Psychiatry (602),Sertraline,Zoloft,"Antidepressant, Selective Serotonin Reuptake Inhibitor (SSRI)",P2,Spring
+Psychiatry (602),Vilazodone,Viibryd,"Antidepressant, Selective Serotonin Reuptake Inhibitor (SSRI)/ 5-HT1A Receptor Partial Agonist",P2,Spring
+Psychiatry (602),Trazodone,Desyrel,"Antidepressant, Serotonin Reuptake Inhibitor",P2,Spring
+Psychiatry (602),Desvenlafaxine,Pristiq,"Antidepressant, Serotonin/Norepinephrine Reuptake Inhibitor (SNRI)",P2,Spring
+Psychiatry (602),Duloxetine,Cymbalta,"Antidepressant, Serotonin/Norepinephrine Reuptake Inhibitor (SNRI)",P2,Spring
+Psychiatry (602),Venlafaxine,Effexor,"Antidepressant, Serotonin/Norepinephrine Reuptake Inhibitor (SNRI)",P2,Spring
+Psychiatry (602),Amitriptyline,Elavil,"Antidepressant, Tricyclic",P2,Spring
+Psychiatry (602),Nortriptyline,Pamelor,"Antidepressant, Tricyclic",P2,Spring
+Psychiatry (602),Mirtazapine,Remeron,Antidepressant; Alpha-2 Antagonist,P2,Spring
+Psychiatry (602),Lithium carbonate,Lithobid,Antimanic Agent,P2,Spring
+Psychiatry (602),Haloperidol,Haldol,Antipsychotic,P2,Spring
+Psychiatry (602),Lurasidone,Latuda,Antipsychotic,P2,Spring
+Psychiatry (602),Aripiprazole,Abilify,"Antipsychotic, Atypical (2nd Generation)",P2,Spring
+Psychiatry (602),Clozapine,Clozaril,"Antipsychotic, Atypical (2nd Generation)",P2,Spring
+Psychiatry (602),Olanzapine,Zyprexa,"Antipsychotic, Atypical (2nd Generation)",P2,Spring
+Psychiatry (602),Quetiapine,Seroquel,"Antipsychotic, Atypical (2nd Generation)",P2,Spring
+Psychiatry (602),Risperidone,Risperdal,"Antipsychotic, Atypical (2nd Generation)",P2,Spring
+Psychiatry (602),Alprazolam,Xanax,Benzodiazepine,P2,Spring
+Psychiatry (602),Clonazepam,Klonopin,Benzodiazepine,P2,Spring
+Psychiatry (602),Diazepam,Valium,Benzodiazepine,P2,Spring
+Psychiatry (602),Lorazepam,Ativan,Benzodiazepine,P2,Spring
+Psychiatry (602),Temazepam,Restoril,Benzodiazepine,P2,Spring
+Psychiatry (602),Eszopiclone,Lunesta,Hypnotic,P2,Spring
+Psychiatry (602),Zolpidem,Ambien,Hypnotic,P2,Spring
+Crit Care/Complex Patient (703),Tacrolimus,Prograf,"Calcineurin Inhibitor, Immunosuppressant Agent",P3,Fall
+Hem/Oncology (605),Anastrozole,Arimidex,"Antineoplastic Agent, Aromatase Inhibitor",P3,Fall
+Hem/Oncology (605),Mycophenolate mofetil,CellCept,Immunosuppressant Agent,P3,Fall
+Hem/Oncology (605),Tamoxifen,"Nolvadex, Soltamox",Selective Estrogen Receptor Modulator (SERM),P3,Fall
+Psychiatry (602),Bupropion,Wellbutrin,"Antidepressant, Smoking Cessation Aid; Dopamine/Norepinephrine-Reuptake Inhibitor",P3,Fall
+Psychiatry (602),Dextroamphetamine/Amphetamine (Mixed Amphetamine Salts),Adderall (XR),Central Nervous System Stimulant,P3,Fall
+Psychiatry (602),Lisdexamfetamine,Vyvanse,Central Nervous System Stimulant,P3,Fall
+Psychiatry (602),Methylphenidate,"Ritalin, Concerta",Central Nervous System Stimulant,P3,Fall
+Psychiatry (602),Modafinil,Provigil,Central Nervous System Stimulant,P3,Fall
+Psychiatry (602),Atomoxetine,Strattera,Selective Norepinephrine Reuptake Inhibitor,P3,Fall
+Psychiatry (602),Varenicline,Chantix,"Smoking Cessation Aid, Partial Nicotine Agonist",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Adapalene,Differin,"Acne Products, Topical",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Clindamycin (Topical),ClindaMax,"Acne Products, Topical; Antibiotic, Lincosamide",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Testosterone,AndroGel,Androgen,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Moxifloxacin (Ophthalmic),Vigamox,"Antibiotic, Fluoroquinolone, Ophthalmic",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Mupirocin (Topical),Bactroban,"Antibiotic, Topical",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Nystatin (Topical),Nystop,"Antifungal Agent, Topical",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Clotrimazole/Betamethasone,Lotrisone,"Antifungal Agent, Topical/ Corticosteroid, Topical",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Brimonidine (Ophthalmic),Alphagan P,"Antiglaucoma, Alpha 2 Agonist",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Bimatoprost,Lumigan,"Antiglaucoma, Prostaglandin",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Latanoprost,Xalatan,"Antiglaucoma, Prostaglandin",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Travoprost,Travatan Z,"Antiglaucoma, Prostaglandin",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Colchicine,Colcrys,Antigout Agent,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Allopurinol,Zyloprim,"Antigout Agent, Xanthine Oxidase Inhibitor",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Febuxostat,Uloric,"Antigout Agent, Xanthine Oxidase Inhibitor",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Hydrocortisone (Topical),"Proctocort, Cortizone","Antihemorrhoidal Agent; Corticosteroid, Rectal/Topical",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Methotrexate,Rheumatrex,"Antineoplastic Agent, Antimetabolite (Antifolate); Antirheumatic, Immunosuppressant Agent",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Timolol (Ophthalmic),"Timoptic, Betimol, Istalol",Beta-1/Beta-2 Blocker,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Alendronate,Fosamax,Bisphosphonate Derivative,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Risedronate,Actonel,Bisphosphonate Derivative,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Zoledronic Acid,"Zometa, Reclast",Bisphosphonate Derivative,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Cyclosporine (Ophthalmic),Restasis,"Calcineurin Inhibitor, Immunosuppressant Agent",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Ethinyl Estradiol/ Desogestrel,Apri,Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Ethinyl Estradiol/ Drospirenone,Yaz,Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Ethinyl Estradiol/ Etonogestrel,Nuvaring,Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Ethinyl Estradiol/ Norethindrone,Loestrin 24 Fe,Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Ethinyl Estradiol/ Norgestimate,Ortho Tri-Cyclen Lo,Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Medroxyprogesterone (Injectable),Depo-Provera,Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Norgestrel,OPill,Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Ethyl estradiol/ Levonorgestrel,"Aviane, Alesse",Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Norethindrone,"Ortho Micronor, Errin",Contraceptive,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Loteprednol,Lotemax,"Corticosteroid, Ophthalmic",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Triamcinolone,Kenalog,"Corticosteroid, Topical",P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Conjugated Estrogen,Premarin tabs,Estrogen Derivative,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Estradiol (Oral),Estrace,Estrogen Derivative,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Estradiol Transdermal Patch,"Vivelle-DOT
+Climara",Estrogen Derivative,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Azathioprine,"Azasan, Imuran",Immunosuppressant Agent,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Progesterone,Prometrium,Progestin,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Raloxifene,Evista,Selective Estrogen Receptor Modulator (SERM),P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Adalimumab,Humira,TNF-alpha inhibitor,P3,Fall
+Women/Bone/Derm/EENT & Joint (609),Etanercept,Enbrel,TNF-alpha inhibitor,P3,Fall
